@@ -1,0 +1,10 @@
+# 公開してよいものだけを許可する（ゲーム本体由来のファイルは一切含めない）
+/*
+!/.gitignore
+!/README.md
+!/tools/
+!/translation/
+!/patch/
+
+# patch はソースと同梱フォントのみ（dist は Release に添付）
+/patch/dist/
