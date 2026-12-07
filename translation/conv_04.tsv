@@ -1,0 +1,250 @@
+conversation_5wwgu9_text	グサグサグサッ！
+conversation_rnl3im_text	外に出て、あたしの刺しっこを使いたいだけなんだよ！
+conversation_2kxxoa_text	グサグサグサッ！
+# signs
+conversation_iyd9iu_text	「警告！　地震発生中！　詳しくはエル・マチーノ町長まで。」
+conversation_jn4gij_text	「鉱夫求む！　東のエル・マチーノへ進み、運命を掘り当てよ！」
+# fen_on_shiners
+conversation_04wf3d_text	しゃべるシャイナーなんて初めて。いつもはただイカれてて危ないだけなのに。
+conversation_mlu9ml_text	ほんと……がっかりだよね！
+conversation_mcuc1c_text	{format highlight}このロージーと話して{format reset}みる。ラスティの居場所を知ってるかもしれない。
+# guarding_hub（シュウィフティ・ショーン：ろれつが回らない見張り）
+conversation_z2w2u3_text	お、お、お、おーい！　どこ行くちゅもりだぁ？
+conversation_n2ebi3_text	うえっ、そいつ今すぐ壊しちゃって！
+conversation_kljpda_text	{format nervous}うわっ！　また地震！{format reset}
+# dorothy_intro
+conversation_t7sxdc_text	どこへ{format emph}行っちゃった{format reset}の、ラスティ？
+# fen_vectron_teleporter_intro
+conversation_vmz2v5_text	ここよ。ベクトロンの入口。
+conversation_iupd4b_text	じゃあ、入りましょうか？
+conversation_bbcmp1_text	言ったでしょ、あたしは{format emph}あの中{format reset}には一緒に行かない。行きたくないの……
+conversation_1rh2uj_text	行きたくても行けないし。{format emph}あんな{format reset}ポータルは通れないの。
+conversation_pkxjfo_text	でも、あの中に{format emph}連れていく{format reset}って約束したから……
+conversation_emqhdd_text	ラスティがあの中にいるかもしれないなら、行かなきゃ。
+conversation_1rkegt_text	じゃあ、行くしかないんだね……
+# fen_vectron_teleporter_ask
+conversation_qrn9qn_text	中ではひとりきりだし、あたしの地図も使えないからね。
+conversation_sfgslu_text	出口は自分で見つけなきゃいけない。
+conversation_j9uqnv_text	本当にやるつもり？
+conversation_69953l_text	わかった……
+conversation_yjswup_text	行くよ……
+conversation_uwxfmo_text	うん、{format emph}あたし{format reset}は無理に行かせたりしないよ。
+# fen_vectron_teleporter_bye
+conversation_91l718_text	出てきたら、あなたを探しに行くから。
+conversation_vmzz9y_text	……
+conversation_u6n77q_text	中で何か動くものを見たら、とにかく逃げて。全力で逃げて……
+conversation_vctaoa_text	……
+# exiting_vectron
+conversation_sp4sbx_text	フェン？
+conversation_rj6ww8_text	フェン!?
+conversation_ad0u27_text	フェン？　わたし……わたしは、フェン。
+conversation_1ajm6u_text	ドロシー？
+conversation_wgoby1_text	ラスティ！
+conversation_r5a8b8_text	ラスティ!?
+# enter_endgame_teleporter_1
+conversation_pgjtz4_text	急いで、フェン！　早く！
+conversation_uzk2jn_text	このままじゃ、町まで{format nervous}戻るなんて無理{format reset}だよ……
+conversation_5rvneb_text	でも、{format emph}あんたたちふたり{format reset}なら間に合うように外に出せる。
+# sign_thehub
+conversation_32yflg_text	「ヘイテン中！　帰レ！」
+# fen_its_gonna_blow
+conversation_ghi2wb_text	ちょっと、こいつ{format nervous}暴走してる！{format reset}
+conversation_8xsftw_text	ここから出よう！　{format emph}今すぐ！{format reset}
+# run_away_with_rusty_3
+conversation_4v2csa_text	シャーマン教授のロケット！
+conversation_izxx5d_text	今すぐ町に戻らなきゃ！
+# easteregg_ending
+conversation_x1pswz_text	ほら！　{format emph}急いで！{format reset}
+conversation_bfup2f_text	迷ってる時間なんてないよ！
+conversation_2ez9yy_text	ほら早く！
+conversation_kuytvd_text	ヒーローごっこはもう十分でしょ。
+# fen_ending_goodbye
+conversation_qsa1um_text	またね、ドット……
+# rocketeer（シャーマン教授：理知的な科学者）
+conversation_hwmfh6_text	ヨンカー町長が道理に耳を傾けてくれればいいのですが。
+conversation_d0ozct_text	理解しないことで生き延びている人とは、話をしようがありません。
+conversation_bdyzc2_text	この地震には、とても奇妙なところがあるのです。
+conversation_tjv7fp_text	わあ！　すてきなロケットね！
+conversation_t09utv_text	ええ、町長が今のところまったく非科学的なので、わたしは非常時の計画を考えておかなければならないのです。
+conversation_f7plgb_text	地震計によると、この地震にはどこかとてもおかしなところがあるのですよ。
+conversation_yhfxkq_text	この鉱山は断層に沿って掘られています。大地震がひとつ来れば、ここはすべて崩れ落ちるかもしれません！
+conversation_k00t1f_text	手遅れになる前に、このロケットを完全に動くようにできればいいのですが。
+conversation_220si9_text	この新しい地震は、もっと詳しく調べる必要があります。多くのものがかかっているのです。
+conversation_yd21lh_text	実はね、ここではふたつの大きな大陸プレートがぶつかっているのです。わたしたちの足のすぐ下で。
+conversation_yhhdlm_text	この町は、何百万年も前にプレートがぶつかったときに隆起した岩の柱の上に建っているのですよ。
+conversation_jd18od_text	へえ……
+conversation_ma515w_text	この奇妙な地震のパターンが少し心配なのです。
+conversation_rh627j_text	地殻の普通の動きによるものではありません。
+conversation_8vxt9k_text	大地震が起きれば、町全体が壊滅するかもしれません。いえ、もっと悪ければ、この星全体が！
+conversation_nid8rc_text	{format emph}うわあ！{format reset}　じゃあ、下では感覚を研ぎ澄ませておかなきゃ。
+conversation_gqcn63_text	その意気です！
+conversation_q2vvjy_text	この奇妙な地震のパターンが、まだ少し気がかりです。
+conversation_46mop5_text	鉱山の底にある守りの壁は、本当に驚異的ですね。
+conversation_k6sl9a_text	わたしの故郷の小さな町、タンブルトンの地下にも壁があったわ。
+conversation_wb49hd_text	実はそれも同じ壁なのです。途切れずに何キロも続いているのですよ！
+conversation_prdn7m_text	ボットが作った単一の構造物としては、現存する最大のものです。地上にあれば宇宙からでも見えるでしょう。
+conversation_0b17qr_text	シャイナーを下に閉じ込めておくためだけに、あれだけのレンガを積んだのね……
+conversation_4s3zz6_text	ええ、シャイナー、つまり{format emph}ホモ・デヴォルウィス{format reset}は、特定の分野ではかなり器用なのです。
+conversation_29dn85_text	地下での暮らしに耐えるために彼らがこしらえた月の果汁は、とても特別なもので……
+conversation_8na87z_text	強い変異原性があり、もちろん中毒性もありますが、極めて効率のいいエネルギー源でもあるのです。
+conversation_auy7u5_text	実は以前の実験でロケット燃料として燃やしてみたのですが、揮発性が高すぎることがわかりました。
+conversation_0144bl_text	守りの壁は、本当に見事なものです。
+conversation_vfvf68_text	洞窟に生える植物について何か知ってる？
+conversation_n56yib_text	わたしは生物学者ではありませんが、ある種の菌類ならそういう環境にも耐えられるかもしれませんね。
+conversation_6u259t_text	それでびっしり覆われた洞窟をまるごと見つけたの。
+conversation_4luy17_text	興味深い！　光合成以外の何かからエネルギーを得ているはずです。それは確かですね。
+conversation_vq8bcq_text	シャイナーを見つけたの。話までしたのよ！　壁の下に村を作ってたわ。
+conversation_qbphbv_text	すばらしい！　現代でしゃべるシャイナーがいるなんて、まったく聞いたことがありません。
+conversation_d8arjf_text	わたしがこの目で見た数少ないシャイナーは、うなり声で意思を伝えていました。まったく理解不能でしたよ！
+conversation_m0q6cs_text	かつてはこの星を支配する種だったという説を唱える文献を読んだことがあります。
+conversation_n96czx_text	ホモ・デヴォルウィスについては、推測以上のことはなかなか言えないのです……
+conversation_9axbnb_text	傷つけずに標本を手に入れるのはほぼ不可能ですし……こちらが傷つけられることもありますから。
+conversation_6qfwjp_text	シャイナーは興味深い種です。あの狂気じみた目の奥に、かすかな個性が見えるのです。
+conversation_wlfozb_text	教授、あなたは頭のいいボットよね。この地震、ボットが起こしてる可能性はあると思う？
+conversation_ylnbuf_text	つまり、誰かが地震を起こしているということですか？
+conversation_x4pgec_text	それなら、最近の地震の震源が妙に一点に絞られていることの説明がつきますね。
+conversation_934xqz_text	震源は、あのイカれた破滅教団の神殿そのものなのです。
+conversation_72gm7a_text	じゃあ、{format emph}ありえる{format reset}ってこと？
+conversation_w0qkeb_text	この仮説を確かめたいなら、{format highlight}風の平原を越えて{format reset}東の神殿へ行き、調べる必要があります。
+conversation_7xmo4l_text	ボットが起こす地震という仮説は、実に興味深いですね。
+conversation_p7mpft_text	さらに調べるなら{format highlight}風の平原を越えて{format reset}ください。町の東側のはしごを降りればいいのです。
+conversation_9zagcy_text	教団は、地震を起こしてるかもしれない装置みたいなものを守ってるの。
+conversation_d8olb4_text	それなら次は、その発生装置を解体することです。それで地震が止まるかもしれません。
+conversation_vts8e3_text	{format emph}やった！{format reset}　解体って楽しそう。やろうよ！
+conversation_ly2vhz_text	このロケットを完成させる必要すらなくなるかもしれませんね。
+conversation_ypryh5_text	宇宙探査船を作るのは簡単な仕事ではないのです。
+conversation_qq0n6k_text	あなたが{format highlight}地震発生装置を止めて{format reset}くれれば、作らずに済むかもしれません。
+conversation_hbhl5o_text	スチームボットに、地震を起こす装置なんて作れるの？
+conversation_dpkudw_text	かなり高度な技術について、深い知識を持っているに違いありません。
+conversation_irqx6c_text	わたしが見たこともないような、未来の技術です……
+conversation_gljg9h_text	昔の測定記録をいくつか調べてパターンを見つけようとしましたが、まったくばらばらなのです。
+conversation_j3paiq_text	揺れの動きが不規則なのは、まだ安心できないということでしょう。
+conversation_w8nhom_text	ロケットいじりをやめる気には、まだとてもなれません。
+conversation_ihi6uu_text	ロケットいじりをやめる気には、まだなれません。
+conversation_j6jtna_text	わたしの同僚が、地下ジャングルからいくつかサンプルを持ち帰ることができました。
+conversation_oepnn1_text	不思議よね？　それにとても危険だし。
+conversation_kul85z_text	うん、かなりイカしてるよね！
+conversation_b4ld5b_text	とにかく、彼によると、植物の体に変異原が入り込んでいる痕跡が見つかったそうです。
+conversation_h8rkzh_text	どうやら、シャイナーがあれほど夢中になっている変異性の{format emph}月の果汁{format reset}を吸ってエネルギーを得ているようですね。
+conversation_bthpa5_text	あそこにはパイプがたくさん{format emph}通ってた{format reset}わ。
+conversation_wvpx34_text	それが汚染源なのは間違いなさそうですね。
+conversation_ll0rrj_text	このジャングルは、ますます奇妙になる一連の出来事の、また新たな謎です。
+conversation_gcue08_text	地震発生装置は全部止めたわ。
+conversation_rhj5jo_text	地震計の数値はばらつかなくなり、一点に集中しました。
+conversation_pgv6y7_text	この前の地震は、シャイナーの国の真ん中から来ています。
+conversation_j878i8_text	もう一度下に戻って、{format highlight}ロージーと話さなきゃ。{format reset}
+conversation_lv5xcl_text	ロケットの準備ができていてよかった。あと最後の準備だけで、いざとなれば出発できます。
+conversation_9rxm14_text	あと最後の準備だけで、大地震が来たときにはこの星を離れられます。
+conversation_tnyv5r_text	宇宙探査船が完成したら、すぐにこの星を離れます。
+conversation_7an1z5_text	どなたでも一緒にどうぞ。全員が乗れる大きさに作りましたから。
+# workbench_conversation
+conversation_f5xes1_text	あっ、あっ、あっ！
+conversation_vwbtbo_text	すごい新しいアップグレードが入ったんだ！　とってもハイテクなやつ！
+conversation_d17hfn_text	あの、えっと、ごめんね、また邪魔して。
+conversation_2hj8xd_text	でも、新しい材料がひと山届いたんだ！　これで道具をもっとアップグレードできるよ。
+conversation_dnpk79_text	えっと……知らせておこうと思って。
+conversation_cq63md_text	こ、こんにちは……？
+conversation_eb2wqf_text	{format nervous}うわあ{format reset}、じゃなくて……こんにちは！
+conversation_6hj11o_text	えっと……新しい部品が届いたんだ！
+conversation_ozu5go_text	これで道具をほとんど全部アップグレードできるよ……つまり、もっとアップグレードできるってこと。すごいでしょ？
+conversation_rkault_text	あの、えっと、きみのアーマー、へこみがあるのに気づいて……
+conversation_8lfpm2_text	新しく届いた厚い装甲板で、アップグレードできるよ。
+conversation_kpzosz_text	そうすれば、その……下で……生き残れる確率が上がるから。
+conversation_vk0in8_text	えっと……どうする？
+conversation_xbec1d_text	えっと……どうする？
+# workbench_conversation_cog_intro
+conversation_4nh80e_text	えっと……その装備、いいね。
+conversation_zb6ryl_text	それで、えっと……コグを使えば強化できるんだ。えっと……やり方、知りたい？
+conversation_k47xd0_text	あ、ごめん……黙ってるね――えっ!?
+conversation_xsq7ao_text	ほんとに知りたいの!?　わっ、わっ、わかった！　わかった！
+conversation_9iwqjw_text	そ、そっか、えっと……うん。ごめん。ぼく、あっちにいるね……
+# workbench_conversation_cog_tutorial
+conversation_e2sw99_text	それで、えっと……コグ {image cogs_small} を使えば{format highlight}道具を強化{format reset}できるんだ。
+conversation_qsonke_text	あちこちでいくつか見かけたかもしれないね。
+conversation_9chqoj_text	作業台で道具のコグ枠を選んで、そこにコグ {image cogs_small} をはめるんだよ。
+conversation_0dnnax_text	あっ！　でも、えっと……心配いらないよ、コグ {image cogs_small} は同じくらい簡単に{format highlight}取り外せる{format reset}から！
+conversation_90zfu2_text	道具をアップグレードしていくと、もっとすごい改造が使えるようになるよ。
+conversation_a5snuc_text	それで、えっと……もう少し話したいことがあるんだけど、聞きたくなければ……
+conversation_b1szsc_text	改造の中には、設計図を見つけないと使えないものもあるんだ。
+conversation_f0xxtp_text	うちの、えっと……地図製作者のデイヴィ・ビッテンボローさんが、いくつか持ってると思うよ。
+conversation_1q2dd2_text	設計図の改造は、たいていかなりかっこいいんだ！　まあ、少なくともぼくはそう思う……
+conversation_i2a540_text	あと、コグ {image cogs_small} はいつでも取り外せるから、いろいろ試してみるといいかも。
+conversation_5p4bi7_text	ときどき組み合わせを変えてみて。えっと、きみがよければだけど……
+conversation_iq6h9b_text	えっと……わあ、最後まで聞いてくれたんだ！　そんな人、あんまりいないのに……
+conversation_e4vdfi_text	じゃあ、えっと……ぼくはここにいるね。
+# fen_wall_found
+conversation_9lkkka_text	ここ、見覚えがある。教団があたしを上に運ぶ途中で通ったのかも。
+conversation_qsa4d1_text	{format nervous}ベクトロンの残骸{format reset}って、あとどれくらい深いところにあると思う？
+conversation_3rahmd_text	まだずっと下よ。ここはまだ探索済みの範囲だもの。
+conversation_xecqeg_text	あ、そう……よかった。ちょっと気になっただけ。
+conversation_mx4ktk_text	あとは、このいまいましい壁を抜ける道を見つけないと。
+conversation_cat8cu_text	おおっ！　{format singsong}爆発の時間！{format reset}
+conversation_nq5gxh_text	だめよ！　この壁はシャイナー戦争のあと、あのイカれた連中が上がってこないように作られたの。
+conversation_gu7tji_text	シャイナーは物を爆破するのが得意だから、壁は爆発に耐えられるように作られてるのよ。
+# fen_below_wall
+conversation_mbv8tf_text	ねえ、あそこ{format nervous}かなり変だった！{format reset}
+conversation_cj1k6o_text	少なくとも、壁の一層目の下には来られたみたい。
+conversation_5mo9pe_text	このあたりに採掘所があるといいんだけど。
+conversation_vizvqs_text	で、そこに何かイカした破壊的なものがあるといいね。
+# fen_on_yarrow
+conversation_rswyd0_text	ねえ、ここって{format emph}いったい{format reset}何？　薄暗くて危なそう。探検しようよ！
+conversation_vqbkn5_text	こんな地下に何かが生えてるなんて、ありえないはずなのに……
+conversation_jk4t0s_text	どんな危険が待ってるかわからないわ。
+conversation_i4oq3o_text	{format laugh}いいね！{format reset}
+conversation_qaywwl_text	飛び込む前に、明かりが十分あるか確かめないと。
+conversation_sf4uwk_text	もう、つまんないなあ。行こうよ！
+# blueprint_vendor_01（デイヴィ・ビッテンボロー：遺物好きの老紳士）
+conversation_1135rj_text	なんということだ！　この地震は困りものですな。町長はぜひ誰かに調べさせるべきです。
+conversation_dq65oq_text	地下のすばらしいお宝がすべて押しつぶされてしまったら？　考えたくもない！
+conversation_3fn5w0_text	じゃあ、宝石がすごく好きなの？
+conversation_npebbg_text	いやいやいや！　わたしが言っているのは{format emph}本物の{format reset}お宝です。魅力的で奇妙な遺物 {image artifacts_small} のことですよ。
+conversation_a7uvtg_text	それ自体がすばらしい物語を語る、見事な品々です。
+conversation_mjgdjr_text	そういう遺物 {image artifacts_small} を見つけたら、ぜひ見せていただけるとうれしいですな。
+conversation_uwhgx6_text	あなたが興味を持ちそうなものを見つけたと思うの。
+conversation_iqy08o_text	わかった、何か面白いものがないか気をつけておくわ。
+conversation_rppjea_text	{format singsong}すばらしい！{format reset}　少なくとも {var num_artifacts_threshold} 個の {image artifacts_small} を持ってきてくれたら、{format highlight}設計図{format reset}を差し上げましょう。
+conversation_br857t_text	{format singsong}なんと！{format reset}　夢じゃないとわかるように、ぐるっと回してつねってください。
+conversation_iptdw9_text	あなたは本当に、伝説の43番目の貴重な遺物 {image artifacts_small} を見つけたのですね。
+conversation_lu65ll_text	どれほどこれを夢見てきたことか。わが一族は何世代にもわたってこれを探してきたのです。早くこの目で拝みたい。
+conversation_wu0y6m_text	……
+conversation_vyiiiz_text	待てよ……
+conversation_ds3fs3_text	これだけ？
+conversation_kheln9_text	これは、なんとも……なんとも……
+conversation_axft9i_text	期待外れだ。
+conversation_66l4aw_text	まあ、一応お礼は言っておきます。
+conversation_6ybt0n_text	人生がひどく無意味に思えてきました。
+conversation_rlfp8l_text	{format singsong}おお、すばらしい！{format reset}　もう {var num_artifacts_current} 個も魅力的な遺物 {image artifacts_small} を見つけたのですね！
+conversation_as6lw7_text	{format singsong}おお、すばらしい！{format reset}　もう {var num_artifacts_current} 個の魅力的な遺物 {image artifacts_small} を見つけたのですね！
+conversation_p7vtak_text	感謝のしるしに、わたしの手持ちから{format highlight}設計図{format reset}をお渡ししましょう。
+conversation_dcphb9_text	作業台に持っていって、コグ改造で有効に使ってください。
+conversation_g8lzbu_text	全部で {var num_artifacts_threshold} 個の遺物 {image artifacts_small} を見せてくれたら、また設計図を差し上げましょう。
+conversation_pwaqqk_text	おや、まだ魅力的な遺物 {image artifacts_small} を{format emph}ひとつも{format reset}見つけていないようですね。
+conversation_tm2fum_text	少なくとも {var num_artifacts_threshold} 個の {image artifacts_small} を持ってきてくれたら、{format highlight}設計図{format reset}を差し上げましょう。
+conversation_31n97u_text	ほう、すてきな遺物 {image artifacts_small} を {var num_artifacts_current} 個見つけたとは、すばらしい。
+conversation_xkdvzp_text	少なくとも {var num_artifacts_threshold} 個の {image artifacts_small} を持ってきてくれたら、{format highlight}設計図{format reset}を差し上げましょう。
+conversation_vj87ok_text	ああ、そうそう！　魅力的な遺物 {image artifacts_small} を {var num_artifacts_current} 個見つけたのですね。
+conversation_c12v5z_text	こういう貴重な品は、どこにでも隠れている可能性があります。
+conversation_r70wn4_text	ですが今のあなたには、動き回るための立派な新しい装備がある。
+conversation_ozgox8_text	しっかり見て回ってくださいね？
+conversation_crg8xl_text	全部で {var num_artifacts_threshold} 個の遺物 {image artifacts_small} を見せてくれたら、また設計図を差し上げましょう。
+conversation_rkqt88_text	あなたはずいぶん精を出してくれた。この星の魅力的な品はすべて見せてもらったと思いますよ。
+conversation_4ngqs0_text	ちょうどよかった、もう設計図が残っていないようですから！
+conversation_75th6d_text	わたしもあなたのように元気な若いボットだったころは、この鉱山じゅうを駆け回って、すばらしい地図を作ったものです。
+conversation_wvg349_text	ひざがポキポキ鳴りだすずっと前に、守りの壁をすべて地図に描き上げたのですよ。
+conversation_90qcuc_text	下の層から始めたのですが、あの話の通じないシャイナーどもにはずいぶん手を焼きました。
+conversation_pffrd2_text	あの連中は見事な職人技に敬意を払わない。あれほどの記念碑に粗末な爆薬を使うとは！　言語道断！
+conversation_fc5nyv_text	壁はもちろん衝撃の大半を吸収しますが、ときどき彼らに破られてしまうのです。
+conversation_219b44_text	風の平原の向こうの神殿に行ったことはある？
+conversation_0anv7h_text	あの遺跡はほとんど地図がありません。神殿は昔から危険な場所でしたから。
+conversation_tv8uil_text	わたしの古い同僚、ロナルド・ハブボットだけが、あそこへ降りていく{format emph}勇気{format reset}がありました。
+conversation_u57vpi_text	その人はどうなったの？
+conversation_g8rvft_text	ああ、どうやら世界の終わりを告げる恐ろしい幻を見たらしくて。
+conversation_02chim_text	それ以来神殿に閉じこもり、あらゆる種類のイカれたボットを周りに集めているのです。
+conversation_i026up_text	あの遺跡には、まだどんなすばらしい遺物 {image artifacts_small} が隠されているのやら。
+conversation_tvge9q_text	鉱山の奥深くには、忘れられた遺物 {image artifacts_small} が{format emph}山ほど{format reset}眠っているはずです。
+conversation_iyk7r0_text	とうに忘れ去られた文化が残した遺品が、見つけられるのを待っているところを想像してごらんなさい。
+conversation_hp4wcb_text	なんと心躍る時代でしょう！　あなたほど深くまで行ったボットは、もう長いこといませんでした。
+conversation_ekx3en_text	もっと深くへ行くべきです。歴史は勇者に味方するものですよ。
+conversation_bb807w_text	西の砂漠は厳しく乾いた土地ですが、ボットたちは何世紀もあそこで暮らしてきました。
+conversation_6e53tq_text	岩と砂の間に、何か魅力的なものが隠れているに違いありません。
+conversation_ja68cp_text	わたしは本当に、すばらしい遺物が大好きなのです。

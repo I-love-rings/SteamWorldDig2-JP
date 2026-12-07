@@ -1,0 +1,337 @@
+quest_get_to_elmachino	～エル・マチーノへ行く～
+quest_talk_to_mayor	～町長と話す～
+quest_gather_resources	～資源を掘る～
+obj_gather_resources	採掘：$%1%{image money_small_up} / $%2%{image money_small_up}
+quest_sell_resources	～資源を売る～
+quest_fix_lamp	～ランプを直す～
+quest_lit_the_lamp	～アーキアに入る～
+quest_find_teleporter	～気送管を直す～
+quest_investigate_cave_in	～通路を片づける～
+quest_get_pressurebomb	～爆薬を探す～
+quest_clear_cave_in	～通路を片づける～
+quest_get_jackhammer	～採掘所を探す～
+quest_report_to_mayor	～町長と話す～
+quest_find_the_hub	～シャイナーの国に入る～
+quest_talk_to_rosie	～ロージーと話す～
+quest_get_grapplinghook	～採掘所に入る～
+quest_find_rocketeer	～賢いボットを探す～
+quest_enter_firetemple	～東の神殿に入る～
+quest_kill_priest	～預言者と対決する～
+quest_destroy_temple_generators	～装置を止める～
+quest_enter_vectron	～ベクトロンを探索する～
+quest_report_to_rosie_vectron1	～オアシスに戻る～
+quest_hubtube	～別の入口を探す～
+quest_confront_rosie	～ロージーと対決する～
+quest_destroy_the_last_generators	～装置を破壊する～
+quest_objective_in_progress	{image objective_in_progress}
+quest_objective_finished	{image objective_finished}
+quest_destroy_the_last_generators_objective_guidance	西の神殿 %3%
+quest_destroy_the_last_generators_objective_fire	東の神殿 %3%
+quest_destroy_the_last_generators_objective_yarrow	ヤロウ %3%
+banner_bonusup	売却ボーナスアップ！
+banner_bonusup_text	ボーナス：%1%%%
+banner_levelup	新しいアップグレードが解禁！
+banner_levelup_text	作業台で購入できます
+banner_gain_ability	%1%を手に入れた！
+banner_died_header	スクラップになった
+banner_blueprint_header	{image cogs_up} %1%
+banner_blueprint_text_in_tools	改造を見る：{indicator_high menu_next_tab}
+banner_blueprint_text_other	作業台で装着できます
+banner_teleport_header	転送チューブ開通！
+banner_secret_header	隠しエリア発見！
+banner_artifact_text	コレクションに追加しました
+popup_died	再組み立て
+popup_died_lost_all_text	スクラップになり、集めた資源をすべて失った。
+popup_died_lost_some_text	スクラップになり、集めた資源の一部を失った。
+popup_died_lost_none_text	スクラップになったが、資源は失わなかった。
+popup_died_end_text	\n町で再組み立てされます。
+popup_died_checkpoint_title	もう一度！
+popup_died_checkpoint_text	最後のチェックポイントで再組み立てされます。
+popup_inventory_discard_title	捨てる
+popup_inventory_discard_text	%2%を%1%個捨てますか？\n\n捨てた資源は二度と戻りません。
+popup_inventory_discard_give_money_text	%2%を%1%個捨てますか？\n\n捨てた資源の代わりに $%3%{image money_small}（$%4%{image money_small} のうち）がもらえます。
+popup_inventory_discard_give_health_text	%2%を%1%個捨てますか？\n\n捨てた資源の代わりに体力が %3% 回復します。
+popup_inventory_discard_give_money_and_health_text	%2%を%1%個捨てますか？\n\n捨てた資源の代わりに $%3%{image money_small}（$%4%{image money_small} のうち）がもらえ、体力が %5% 回復します。
+popup_find_map_title	マップ
+popup_find_map_text	{indicator menu_pause} でワールドマップを見られます。
+popup_press_input_title_gamepad	ボタンの割り当て
+popup_press_input_title_keyboard	キーの割り当て
+popup_press_input_text_gamepad	この操作に割り当てるボタンを押してください。\n\n{indicator menu_pause} でキャンセル。
+popup_press_input_text_keyboard	この操作に割り当てるキーを押してください。\n\n{indicator menu_pause} でキャンセル。
+popup_wrong_input_type_title	入力の種類が違います
+popup_wrong_input_type_text	ゲームパッドとキーボード／マウスを混ぜて割り当てることはできません。
+popup_error_mouse_left_title	予約済みのボタン
+popup_error_mouse_left_text	マウスの左ボタンは割り当てられません。
+popup_tools_screen_buy_upgrade_title	アップグレード購入
+popup_tools_screen_buy_upgrade_text	%1%を $%2%{image money_small} で買いますか？
+popup_tools_screen_enable_cog_title	コグ改造を有効化
+popup_tools_screen_enable_cog_text	このコグ改造を使うと冒険が難しくなります。そのぶん楽しくなるかも！\n\n本当に有効にしますか？
+popup_difficulty_title	難易度の選択
+popup_difficulty_newgame_text	どのくらいの手ごたえが好みですか？\n設定はいつでも変更できます。
+popup_difficulty_change_text	どのくらいの手ごたえが好みですか？\n現在の難易度：%1%
+main_menu_start	ゲームスタート
+main_menu_options	オプション
+main_menu_extras	おまけ
+main_menu_exit	終了
+menu_profile_slot_empty_header	ニューゲーム
+menu_profile_slot_empty_details	新しい冒険を始める
+menu_profile_header	ゲーム
+menu_profile_header_corrupt	破損
+menu_profile_corrupt_desc	読み込めません
+popup_info_profile_corrupt_title	プロフィール破損
+popup_info_profile_corrupt_text	このプロフィールは読み込めません。
+menu_profile_delete	セーブを削除
+menu_profile_continue	コンティニュー
+menu_profile_start	ゲームスタート
+menu_profile_money	$%1% {image money_profile}
+menu_profile_cogs	%1% {image cogs_profile}
+menu_profile_artifacts	%1% / %2% {image artifacts_profile}
+menu_profile_secrets_header	秘密
+menu_credits	クレジット
+menu_contact	連絡先
+popup_confirm_erase_profile_title	プロフィールを削除しますか？
+popup_confirm_erase_profile_text	このプロフィールを削除すると、暗い地の底へ永遠に消えてしまいます……本当によろしいですか？
+menu_gamepad_info	ゲームパッドでのプレイがおすすめ。さあ手に取って、掘って掘って掘りまくれ！
+menu_epilepsy_info_header	警告：光過敏性発作／てんかん発作について
+menu_epilepsy_info_text	このゲームには、てんかん発作を引き起こすおそれのある場面が含まれています。\n\n危険を減らすには、「オプション」メニューの「点滅をオフ」をご覧ください。
+menu_xp_level	レベル %1%
+menu_xp_tonext	次まで：%1% XP
+xp_bar_level_up	レベルアップ！
+ui_status_label_hits	{image hits} x %1%
+ui_status_inventory_full	空きがありません
+menu_statusui_currency_cogs	{format header_drop}%1%
+menu_statusui_currency_money	{format header_drop}$%1%
+menu_statusui_currency_cogs_presentation	{format currency_presentation}+%1%
+menu_statusui_currency_money_presentation	{format currency_presentation}+$%1%
+menu_statusui_currency_cogs_presentation_negative	{format currency_presentation_negative}-%1%
+menu_statusui_currency_money_presentation_negative	{format currency_presentation_negative}-$%1%
+menu_currency_money	$%1% {image money}
+menu_currency_money_small	$%1%{image money_small}
+menu_sell_resources_stack	x %1%
+menu_sell_resources_bonus	ボーナス：%1%%%
+menu_sell_resources_value	売値：
+menu_contact_top_header	ご意見をどうぞ！
+menu_contact_text	SteamWorld へようこそ！　皆さんのような方々のおかげで、わたしたち Image & Form は毎日仕事ができています。お話ししたいことがあれば、気軽に連絡をください。オフラインになることはめったにないので、すぐにお返事します。（※英語での対応になります）
+menu_contact_signature	– Brjánn, CEO
+menu_twitter_text	Twitter: @imageform
+menu_facebook_text	Facebook: Image & Form Games
+menu_youtube_text	YouTube: youtube.com/c/imageform
+menu_website_text	ウェブサイト: www.imageform.se
+menu_email_text	メール: info@imageform.se
+menu_ranking_header	ランキング
+menu_ranking_playtime	タイム
+menu_ranking_deaths	死亡回数
+menu_ranking_networth	資産
+menu_ranking_secrets	秘密
+menu_ranking_close	閉じる
+menu_map_header	マップ
+menu_map_secrets	%1%\n秘密：%2%%%
+menu_map_no_secrets	%1%
+menu_map_legend_player	ドロシー
+menu_map_legend_door	ドア
+menu_map_legend_tube	チューブ
+menu_map_legend_cave	洞窟
+menu_map_legend_cave_done	攻略済み洞窟
+menu_map_legend_quest	クエスト
+menu_teleport_prompt	移動
+menu_quest_sequence_done_prompt	次へ
+menu_quick_hub_teleport	帰還（エル・マチーノ）
+menu_quick_return_teleport	最後にいた場所
+menu_map_zoom	ズーム切り替え
+tube_teleporter_yarrow_2_tumblers_01	きらめく木立
+tube_teleporter_yarrow_2_tumblers_02	酸の沼の上
+tube_teleporter_yarrow_2_lock_01	酸の沼の下
+tube_teleporter_yarrow_2_spitters	キノコの池
+tube_teleporter_yarrow_2_bats	蚊の地雷原
+tube_firetemple_teleporter_01	入口の縦穴
+tube_firetemple_teleporter_02	コンベア迷路
+tube_firetemple_teleporter_03	溶岩しずくの回廊
+tube_firetemple_teleporter_04	ゴーレムの祭壇
+tube_firetemple_teleporter_05	神殿の奥底
+tube_firetemple_teleporter_06	溶岩の空中庭園
+tube_firetemple_teleporter_09	溶岩の大河
+tube_firetemple_teleporter_08	武器庫の入口
+tube_firetemple_teleporter_07	地下の入口
+tube_firetemple_teleporter_10	至聖所
+tube_archaea_teleporter_01	赤岩の通路
+tube_archaea_teleporter_02	サボテン農園
+tube_archaea_teleporter_03	壁の上
+tube_archaea_teleporter_04	壁の下
+tube_archaea_teleporter_05	下層採掘拠点
+tube_archaea_teleporter_06	鉱山の底
+tube_eastdesert_teleporter_01	神殿の入口
+tube_thehub_teleporter_01	オアシス
+tube_elmachino_teleporter_01	エル・マチーノ
+tube_templeofguidance_teleporter_01	神殿の下層縦穴
+tube_temple_of_guidance2_teleporter	神殿の貯水槽
+menu_upgrades_header_cogs	コグ改造
+menu_upgrades_header_upgrades	アップグレード
+menu_upgrades_minor_prompt_insertcogs	コグを入れる
+menu_upgrades_minor_prompt_removecogs	コグを外す
+menu_upgrades_price	$%1%{image money_up}
+menu_upgrades_level	必要レベル %1%
+menu_upgrades_maxed	MAX
+menu_upgrades_tooltier	%2% ランク%1%
+menu_upgrades_switch_to_cogs	コグ改造へ
+menu_upgrades_switch_to_upgrade	アップグレードへ
+menu_upgrades_buy_upgrade	アップグレード購入
+menu_upgrades_cogs_slot	改造を装着
+menu_upgrades_cogs_unslot	改造を外す
+menu_upgrades_lockedupgrade	（入手不可）
+menu_upgrades_desc_minor_upper_needlevel	{format upgrade_locked}- %2% ランク%1% が必要 -{format reset}
+menu_upgrades_desc_minor_upper_needworkbench	{format upgrade_locked}- 作業台で装着 -{format reset}
+menu_upgrades_desc_minor_upper_needcog	{format upgrade_locked}- {image cogs_small} アップグレード・コグが必要 -{format reset}
+menu_upgrades_desc_minor_upper_needcogs	{format upgrade_locked}- {image cogs_small} アップグレード・コグが %1% 個必要 -{format reset}
+menu_upgrades_desc_minor_upper_havecog	- {image cogs_small} 1個で装着可能 -
+menu_upgrades_desc_minor_upper_havecogs	- {image cogs_small} %1% 個で装着可能 -
+menu_upgrades_desc_minor_upper_nocogs	- コグなしで装着可能 -
+menu_upgrades_desc_minor_upper_cogged_needworkbench	{format upgrade_locked}- 作業台で取り外し -{format reset}
+menu_upgrades_desc_minor_upper_cogged	- 装着中 -
+menu_upgrades_desc_minor_header_needblueprint	？？？
+menu_upgrades_desc_minor_upper_needblueprint	{format upgrade_locked}- 設計図が必要 -{format reset}
+menu_upgrades_desc_minor_needblueprint	このコグ改造を使うには設計図が必要です。
+menu_upgrades_desc_major_upper_needlevel	{format upgrade_locked}- 次のアップグレードはレベル %1% -{format reset}
+menu_upgrades_desc_major_upper_cantafford	{format upgrade_locked}- $%1%{image money_small} でアップグレード可能 -{format reset}
+menu_upgrades_desc_major_upper_price	- $%1%{image money_small} でアップグレード可能 -
+menu_upgrades_desc_major_upper_needworkbench	{format upgrade_locked}- 作業台で $%1%{image money_small} でアップグレード -{format reset}
+menu_upgrades_desc_major_upper_needlevel_us	{format upgrade_locked}- レベル %1% で解禁 -{format reset}
+menu_upgrades_desc_major_upper_cantafford_us	{format upgrade_locked}- $%1%{image money_small} で購入可能 -{format reset}
+menu_upgrades_desc_major_upper_price_us	- $%1%{image money_small} で購入可能 -
+menu_upgrades_desc_major_upper_max	この道具は最高ランクまでアップグレード済みです。
+menu_upgrades_desc_major_upper_cantupgrade	この道具はアップグレードできません。
+menu_upgrades_desc_major_header_unavailable	？？？
+menu_upgrades_desc_major_upper_unavailable	{format upgrade_locked}- 入手不可 -{format reset}
+menu_upgrades_desc_major_unavailable	このアップグレードはまだ見つけていません。
+menu_upgrades_desc_major_upper_tier	- %2% ランク%1% -
+menu_upgrades_desc_unlock_cog	コグ改造：%1%
+menu_upgrades_desc_unlock_cog_header	解禁されるコグ改造：
+menu_collectibles_header	遺物
+menu_collectibles_empty	遺物なし
+menu_collectibles_empty_header	遺物なし
+menu_collectibles_empty_text	まだ遺物を見つけていません。見つけるとここに表示されます。
+menu_collectibles_totalcollect_text	収集数
+menu_collectibles_totalcollect	%1%/%2%
+menu_inventory_header	資源
+menu_inventory_slot_value	$%1%{image money_small}
+menu_inventory_totalvalue	$%1%
+menu_inventory_totalvalue_text	合計価値：
+menu_inventory_discard_prompt	捨てる
+menu_inventory_infobox_header	%2% x %1%
+menu_inventory_infobox_header_empty	空きスロット
+menu_inventory_infobox_header_money	$%1%{image money}
+menu_inventory_infobox_text_empty	このスロットには、同じ鉱石を4個まで、または貴重な宝石を1個入れられます。
+menu_system_header	システム
+menu_system_selfdestruct	自爆
+menu_system_selfdestruct_desc	自爆して、町で再組み立てしてもらう。
+menu_system_selfdestruct_checkpoint	自爆
+menu_system_selfdestruct_checkpoint_desc	自爆して、最後のチェックポイントに戻る。
+menu_system_town_portal	{image town_portal} 恩赦のポータル {image town_portal}
+menu_system_town_portal_desc	コグ改造「恩赦のポータル」で町へテレポートする。
+menu_system_difficulty	難易度
+menu_system_difficulty_desc	難易度を変更する。
+menu_system_options	オプション
+menu_system_options_desc	設定・操作・言語などを変更する。
+menu_system_exit	終了
+menu_system_exit_desc	メインメニューに戻る。セーブしていない進行状況は失われる。
+popup_exittomenu_title	終了
+popup_exittomenu_text	セーブしていない進行状況は失われます。メインメニューに戻りますか？\n最後のセーブからの経過時間：%1%分%2%秒
+popup_selfdestruct_title	自爆
+popup_selfdestruct_text	持っている資源を失うことがあり、町で再組み立てされます。本当に自爆しますか？
+popup_selfdestruct_checkpoint_text	最後のチェックポイントに戻ります。本当に自爆しますか？
+popup_town_portal_title	テレポート
+popup_town_portal_text	町へテレポートしますか？
+popup_town_portal_disabled_title	ポータル使用不可
+popup_town_portal_disabled_text	ここでは恩赦のポータルを使えません。敵から離れた地面の上で、洞窟の外にいる必要があります。
+menu_options	オプション
+menu_options_changing_language	言語を変更中……
+menu_options_pleasewait	お待ちください……
+menu_options_reset	すべての設定をリセット
+menu_options_category_game	ゲーム
+menu_options_category_game_desc	ゲームの設定を変更します。
+menu_options_category_video	画面
+menu_options_category_video_desc	画面の設定を変更します。
+menu_options_category_video2	画面（詳細）
+menu_options_category_video2_desc	画面の詳細な設定を変更します。
+menu_options_category_sound	サウンド
+menu_options_category_sound_desc	サウンドの設定を変更します。
+menu_options_category_language	言語
+menu_options_category_language_desc	言語を変更します。
+menu_options_category_input	操作
+menu_options_category_input_desc	操作の設定を変更します。
+menu_options_category_back	戻る
+menu_options_category_back_desc	前のメニューに戻ります。
+menu_options_sound_music	BGM音量
+menu_options_sound_sound	効果音量
+menu_options_rumble	振動
+menu_options_rumble_desc	振動の強さを調整します。左端までドラッグすると振動がオフになります。
+menu_options_disable_flashing	点滅をオフ
+menu_options_disable_flashing_desc	一部の点滅する光をオフにします。チェックを入れてからゲームを再読み込みしてください。
+menu_options_skip_intro	情報・オープニング画面をスキップ
+menu_options_skip_intro_desc	メインメニューの前の情報画面とオープニング画面をスキップします。
+menu_options_lost_focus_pause	非アクティブ時にポーズ
+menu_options_lost_focus_pause_desc	ゲームのウィンドウが非アクティブになったらポーズします。
+menu_options_sound_music_desc	BGMの音量を変更します。
+menu_options_sound_sound_desc	効果音の音量を変更します。
+menu_options_fullscreen	フルスクリーン
+menu_options_fullscreen_desc	フルスクリーンとウィンドウ表示を切り替えます。
+menu_options_vsync	垂直同期
+menu_options_vsync_desc	垂直同期を有効にします。画面のちらつきと消費電力を抑えられますが、表示の遅延が増えることがあります。
+menu_options_enable_ao	アンビエントオクルージョン
+menu_options_enable_ao_desc	アンビエントオクルージョンを有効にし、物に陰影をつけます。負荷：高
+menu_options_enable_bloom	ブルーム
+menu_options_enable_bloom_desc	ブルーム効果を有効にします。負荷：中
+menu_options_gamma	明るさ
+menu_options_gamma_desc	明るさ（ガンマ）を調整します。
+menu_options_res_scale	解像度スケール
+menu_options_res_scale_desc	ゲーム画面の解像度スケールを調整します。動作を軽くするには低めに設定してください。
+menu_options_safe_area_resize	オーバースキャン調整
+menu_options_safe_area_resize_desc	UIの大きさを表示領域に収まるように調整します。
+menu_options_screen_custom_scale	ポーズ画面UIの大きさ
+menu_options_screen_custom_scale_desc	ポーズ画面のUIの大きさを調整します。
+menu_options_blackbars	ウルトラワイド時の黒帯
+menu_options_blackbars_desc	ウルトラワイド画面のとき、上下の表示範囲を狭める代わりに左右に黒帯を表示します。
+menu_options_hiqualitylight	高品質ライトテクスチャ
+menu_options_hiqualitylight_desc	16ビットのライトテクスチャを使い、光の縞模様を減らします。負荷：小
+menu_options_set_input	設定
+menu_options_clear_input	消去
+menu_options_reset_all_inputs	操作をリセット
+menu_options_input_move_up	上を見る／はしごを登る
+menu_options_input_move_up_desc	上を見る、はしごを登る。
+menu_options_input_move_down	下を見る／はしごを降りる
+menu_options_input_move_down_desc	下を見る、はしごを降りる。
+menu_options_input_move_left	左へ移動
+menu_options_input_move_left_desc	左へ歩く。
+menu_options_input_move_right	右へ移動
+menu_options_input_move_right_desc	右へ歩く。
+menu_options_input_jump	ジャンプ
+menu_options_input_jump_desc	ジャンプ！　長押しで高く跳ぶ。
+menu_options_input_run	ダッシュ
+menu_options_input_run_desc	長押しで速く走る。アップグレードが必要。
+menu_options_input_interact	調べる
+menu_options_input_interact_desc	近くの特定の物や人に働きかける。
+menu_options_input_talk_to_buddy	相棒と話す
+menu_options_input_talk_to_buddy_desc	特定の場面で相棒と話す。
+menu_options_input_skip	スキップ
+menu_options_input_skip_desc	2回押すと会話や一部の場面（鉱石の売却など）をスキップする。
+menu_options_input_tool_pickaxe	ツルハシを使う
+menu_options_input_tool_pickaxe_desc	ツルハシを使う。
+menu_options_input_tool_pressurebomb	圧力ボムを使う
+menu_options_input_tool_pressurebomb_desc	圧力ボムを使う。
+menu_options_input_tool_jackhammer	ジャックハンマーを使う
+menu_options_input_tool_jackhammer_desc	長押しでジャックハンマーを使う。
+menu_options_input_tool_hookshot	フックショットを使う
+menu_options_input_tool_hookshot_desc	フックショットを使う。
+menu_options_reset_text	設定を初期状態に戻しますか？
+menu_options_reset_title	設定のリセット
+menu_options_reset_controls_text	操作を初期設定に戻しますか？
+menu_options_reset_controls_title	操作のリセット
+message_pre	>
+message_post	_
+language_english	English
+language_spanish	Español
+language_portuguese	Português
+language_italian	Italiano
+language_german	Deutsch
+language_french	Français
+language_russian	Русский
+language_japanese	日本語

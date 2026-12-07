@@ -1,0 +1,247 @@
+# buddy_need_light
+conversation_q6n8pp_text	ねえ、暗くなってきた。光でできてるあたしでも、ほとんど何も見えないんだけど。
+conversation_1dc723_text	{format highlight}町に戻って{format reset}ランプを補充してよ。こんなとこで迷子になるのはごめんだから。
+# fen_cave_in
+conversation_ytvst4_text	ここが赤岩の通路ね。たしかに落盤してる。
+conversation_ac4a61_text	爆薬があれば、このガレキなんてすぐ吹っ飛ばせるのに。
+conversation_f2qhr1_text	それ、悪くない考えね！　町に戻って聞いて回ってみる。
+conversation_8j9cex_text	{format laugh}やった、爆薬！{format reset}　ついでにあんたの部品もいくつか吹っ飛ぶかもね……
+conversation_0g7tly_text	もう！　とにかくあの気送管を片づけましょ。
+conversation_n67xrl_text	ここが赤岩の通路ね。すっかり崩れてる。
+conversation_1kwj0v_text	爆弾を使えば片づけられるじゃん。
+conversation_661ekz_text	あなたの破壊好きをあおるのはよくないけど、悪くない考えね。
+conversation_xdrduu_text	{format laugh}やった、爆薬！{format reset}　ついでにあんたの部品もいくつか吹っ飛ぶかもね！
+conversation_6c0vsm_text	もう！　まずはあの気送管を試してみましょ、いい？
+# mechanic（タートル・バケット：気弱な整備士。「ぼく」「あの、えっと」）
+conversation_h5wj1m_text	あの、迷惑はかけたくないんだけど……この{format nervous}地震{format reset}、ちょっと怖いよね。
+conversation_o86kfe_text	でも、えっと……本当に問題なら、町長さんがもっと心配してるはずだよね。
+conversation_o2oiou_text	町長さんは、この{format nervous}地震{format reset}は心配いらないって言ってるから、えっと、きっとそうなんだよね。
+conversation_h7ppy6_text	あ、あの、こんにちは……
+conversation_kg1mo1_text	明かりが壊れてるみたいだね。
+conversation_q3my9j_text	ぼくなら、えっと……こんなに{format nervous}ゴロゴロ揺れてる{format reset}ときに暗闇をうろつきたくはないな。
+conversation_ltmso8_text	だから、えっと……鉱山に行くなら、その……先に{format highlight}明かりを直した{format reset}ほうがいいよ。
+conversation_9zjn4q_text	ここの作業台、使っていいよ……よかったら。
+conversation_izda31_text	その明かりなら、ぼくの作業台で{format highlight}直せる{format reset}よ……よかったら。
+conversation_649j7z_text	あの、そのブーツ、いいね。
+conversation_fjqq9f_text	そう？　砂漠の地下にあった機械で強化されたの。
+conversation_v3f2hn_text	追加の、えっと、スプリント油圧機のおかげで、すっごく、すっごく速くなってるはずだよ。
+conversation_qnv8df_text	採掘所にある装備の機械って、かなりかっこいいよね？
+conversation_f9qput_text	あ……えっと、そっか。うん、あれは鉱山のあちこちにあるんだ。
+conversation_ji4atj_text	えっと、あれはとても、{format emph}とても古い{format reset}んだ。誰が作ったのかはよくわからないけど、ぼくらボットにはちゃんと使えるんだよ。
+conversation_kn7n3g_text	長い年月をかけて、鉱夫ボットたちがその機械のまわりに採掘所を作ってきたんだ。
+conversation_w8uqp5_text	いくつかは場所がわかってるけど、えっと、鉱山は掘られてる部分よりずっと、{format emph}ずっと大きい{format reset}んだ。
+conversation_m5pbwk_text	すごい装備のある別の採掘所が、もっと深い、えっと……地図にない場所に埋もれてるって読んだことがあるよ。
+conversation_wad1be_text	あ……えっと、もちろん。
+conversation_apkmkg_text	わあ、圧力ボムのランチャーを見つけたんだね！
+conversation_qjmh35_text	三連プランジャー構造のおかげで、サイフォン管の流れがとっても{format singsong}なめらか{format reset}なんだ。
+conversation_ua28gp_text	自己粘着式の弾を撃ち出して、どんな面にもくっついてから爆発するんだよ。
+conversation_saczrj_text	きっと派手に水しぶきが上がるよ！　へへ……
+conversation_tz9y1l_text	あ……ごめん。えっと、つい夢中になっちゃった。
+conversation_yxae4k_text	あ、えっと……石工の詰所までたどり着けたんだね。
+conversation_rz6lrl_text	そのハンマーはものすごいパンチを打ち込んで、いちばん硬いレンガだって打ち砕けるんだ。
+conversation_art1sv_text	これで壁の向こう側もらくらく探検できるよ。
+conversation_1ghl26_text	しかも燃料タンクもアップグレードできるし、もう至れり尽くせりだよ！
+conversation_a315z5_text	もっと強い空気圧シリンダーにすれば、最高速度も上げられるし……
+conversation_lyy59m_text	あ、えっと、つまり、伸びしろがたくさんあるってことだよ。
+conversation_ornloo_text	{format singsong}わあ！{format reset}　洞窟探検家の詰所はもう無くなったと思ってたのに！
+conversation_uo7wrd_text	それでも昔のフックショットを見つけたんだね！
+conversation_4x94pz_text	これがあれば、今まで{format emph}なかった{format reset}くらい鉱山をビュンビュン飛び回れるよ。
+conversation_wt4pay_text	これでほとんどどんな隅っこでも探検できるね！
+conversation_jc96m9_text	この鉱山には、見つけられるのを待ってる秘密がいっぱいなんだ。
+conversation_xxorzf_text	{format singsong}うわあ！{format reset}　それって、まさか？
+conversation_h0sfna_text	いったいどうやってイグニッション・アックスなんて手に入れたの？
+conversation_4p03fk_text	あ、きっと東の神殿のどこかに隠されてたんだね。
+conversation_7shcmp_text	工具の雑誌で読んだことがあるんだ。これがまだ存在してるなんて……{format emph}信じられない{format reset}よ！
+conversation_9e6rbj_text	え、えっと……すごくいいね。
+conversation_8x0zgn_text	うそでしょ！　まさか飛行士の詰所まで行ってきたの!?
+conversation_gqdbky_text	あそこは鉱山の今の部分よりずっと下に埋もれてるって話だったのに。
+conversation_34ele3_text	本物のジェットエンジンを見られる日が来るなんて、夢にも思わなかった！
+conversation_vr5wop_text	オタク心がうずいちゃうよ！
+conversation_0czv1r_text	それがあれば鉱山じゅうを移動できるよ。今まで絶対に届かなかった場所も探検できるんだ。
+conversation_2bpv40_text	鉱山はもう、きみの思いのままだね。
+conversation_6c8k38_text	ぼく、それ用のすごいアップグレードだって作れると思うよ……えっと、きみがよければだけど……
+conversation_kddst5_text	えっと、鉱山の下のジャングル……町じゅうのうわさになってるよ。
+conversation_1ibifo_text	ここまで広がってこないといいな。えっと……ぼく、あの恐ろしいサボテンに近づくのも嫌なんだ。
+conversation_qxg2dp_text	いい草刈り機があれば、えっと……あんな植物なんて粉々にできるだろうね。
+conversation_jn0ayb_text	そういうものがある古い採掘所がないのが残念だな……
+conversation_evptsm_text	えっと、あの{format nervous}奇妙な植物{format reset}がこの町まで来ないといいんだけど。
+conversation_d2k8hv_text	えっと、教授の邪魔はしたくないんだけど……
+conversation_zfm1c4_text	ロケットが完成したんだし、中をちょっとだけ見せてもらえないか頼んでみようかな？
+conversation_js74jz_text	すっごく、すっごくかっこいいよね？
+conversation_bufmli_text	えっと、あのロケットの中、ぜひ見てみたいなあ……
+conversation_yxbbjn_text	ロケットってかっこいい！
+conversation_1ovqzn_text	装備の修理や強化は、ぼくの作業台で、えっと……いつでもどうぞ。
+# fen_cave_in_bomb
+conversation_4dhtk4_text	よーし、こいつを{format singsong}こっぱみじん{format reset}にしちゃおう！
+conversation_eff23g_text	その見境のない破壊癖、誰かに相談したほうがいいわよ。
+conversation_oxrw0l_text	今まさにあんたに相談してるじゃん。あたしが破壊の話をしてないときなんてある？
+conversation_nmb2rq_text	そうね……
+# buddy_reminder_use_cogs
+conversation_t0dmfu_text	なんで見つけたコグ {image cogs_small} を、イカれたボットみたいにため込んでるの？
+conversation_w2gq2j_text	さっさと作業台で使いなよ！
+# rosie（ロージー：シャイナーのリーダー。豪快で情に厚い。「あたい」）
+conversation_enxhfq_text	わあ！　ここってすごいところね！
+conversation_dsse8r_text	ありがとよ。あたいがこのオアシスを作って、仲間を集めたんだ。守るためにね！
+conversation_fu699v_text	落ち着かせて満足させとけば、みんなここにいてくれる。中で安全にね。
+conversation_hx3qqt_text	少なくとも、あんたの友達がこの地震を持ち込むまではそうだったよ。
+conversation_6o8eta_text	どうしてラスティがそんなことを？　彼はベクトロンからみんなを救うために{format emph}命をかけた{format reset}のよ。
+conversation_x9aify_text	あんた、そいつのことを本当によく知ってたのかい？　あのキラキラした化け物との戦いで変わっちまったのかもよ？
+conversation_y8f4q2_text	それがベクトロンのやり方……{format nervous}変えられちゃうの。{format reset}
+conversation_qjs5hn_text	あいつはここに来て、鉱山をあたいらの頭の上に崩してやるって言ったんだ。なんとか追い払ったけどね！
+conversation_mbjnhf_text	ごめんなさい、わたし……彼を見つけられたら……話ができたら……
+conversation_7sza3z_text	あんたが義理堅いのはわかるよ。でも地震の元を見つければ、自分の目で確かめられる。
+conversation_hihmd6_text	あんたなら地震を止められるかもしれない。あたいも{format emph}あんた{format reset}にできるだけ手を貸すよ。
+conversation_47pkq7_text	あたいが倉庫に使ってる{format highlight}採掘所に入りな{format reset}。中の古い道具の機械が役に立つかもしれない。
+conversation_m6cj0e_text	{format highlight}採掘所に入って{format reset}、必要なもんは何でも持ってきな。
+conversation_4vzxih_text	倉庫で使えるもんが見つかってよかったよ。準備万端って顔だね！
+conversation_f1jnf5_text	さあ、この地震がどこから来てるのか突き止めて、止めとくれ。
+conversation_ln5j60_text	仲間を守るのに力を貸しとくれ！　あたいは、みんなに言うことを聞かせるだけで精一杯なんだ。
+conversation_u5463y_text	地震のことはこれ以上わからないけど、地上で{format highlight}賢いボットを探して{format reset}みたらどうだい？
+conversation_dohwhw_text	そうすれば、ラスティがどこへ行ったのかもわかるかも……やっと！
+conversation_77fdqq_text	地上で{format highlight}賢いロボットを探しな{format reset}。
+conversation_0jmccn_text	地震がどこから来てるのか教えてくれるかもしれない。
+conversation_xpdrbe_text	この前の地震は東の神殿から来たってわかったの。
+conversation_oqlaq7_text	あそこの破滅教団は、破壊以外何も崇めちゃいない。
+conversation_1kkqf6_text	うん、あいつらのことならちょっとは知ってる。
+conversation_v0wzpo_text	地震に関係するもんなら、何だって守ろうとするだろうね。
+conversation_nytcr5_text	{format highlight}神殿を探して{format reset}地震の元を見つけるんだ。
+conversation_x2gmu8_text	{format highlight}神殿を探して{format reset}地震の元を見つけるんだ。
+conversation_ly3hpt_text	あなたの言うとおりだったわ、ロージー。この件には{format highlight}ラスティが関わってる{format reset}。
+conversation_mp86jk_text	これでわかっただろ……{format emph}あいつは悪だ！{format reset}
+conversation_26ewef_text	彼は地震を起こす終末装置みたいなものを作ってたの。
+conversation_r154n3_text	{format highlight}その装置を壊す{format reset}んだ！　あたいは仲間を守りたいけど、あれはみんなにとって危険なんだよ。
+conversation_mlv5kh_text	何をぐずぐずしてんの？　ぶっ壊すものがあるんだよ！
+conversation_607awg_text	あんたには地震を止めるチャンスがある。{format highlight}終末装置を壊しな！{format reset}
+conversation_ck3lck_text	地震を起こしてたものを止められたわ。
+conversation_kd9cyi_text	でかした！　本当にやってのけたんだね！
+conversation_mw42bj_text	そうだよ、やったんだから！
+conversation_3beotd_text	でも、ラスティの手がかりはまだないの……
+conversation_akywya_text	ふむ……そのベクトロンとやらがあいつを変えちまったんなら、あいつはそこにいるんじゃないかい？　その残骸の中に。
+conversation_rwy0gr_text	あの終末装置、一部はベクトロンの技術で作られて{format emph}た{format reset}わ……
+conversation_ucjkci_text	ちょっと、何考えてるかわかってるからね！　あそこには{format nervous}戻りたくない！{format reset}
+conversation_7irted_text	あそこがどんな場所か知らないでしょ。自分の意志を持てないってのがどういうことか。
+conversation_21ym6y_text	ここまで来たのよ……今さら止まれない。入口を教えてくれたら、フェン……
+conversation_oredyt_text	なんで？　なんで代わりに何かぶっ壊しに行っちゃダメなの？
+conversation_tc3nlv_text	ベクトロンを倒したのは彼なの。ラスティはわたしたちを救ってくれた……
+conversation_0xyfid_text	……
+conversation_uvs1vb_text	連れてってあげる。でも{format highlight}ベクトロンに入ったら{format reset}、そこからはあんたひとりだからね。
+conversation_pq0jjj_text	ラスティを見つけるには、{format highlight}ベクトロンに入る{format reset}しかないよ。
+conversation_vcgjsk_text	やっぱり代わりに何かぶっ壊しに行かない？
+conversation_3bw741_text	{format emph}戻ってきた{format reset}んだね……
+conversation_6r8y8d_text	ええ……でも、ラスティの手がかりは何もなかったわ。
+conversation_jdhos3_text	でも、終末装置が{format emph}ほかにもある{format reset}ってことはわかったよ。
+conversation_hlfgz1_text	だろうね！　あいつは頭がいいから、卵をひとつのかごに盛ったりはしないのさ。
+conversation_kix6a6_text	こりゃまずい。あんたが{format emph}全部見つけ{format reset}なきゃ！　そうしないと誰も安全じゃない。
+conversation_58f8ga_text	ドロシー……あたし、もう場所はわかってる。はっきり感じたの。そこに力が流れ込んでるのを。
+conversation_diuokv_text	ひとつは、{format emph}あたしが見つかった神殿{format reset}の中。
+conversation_5npqb6_text	ふたつめは、ここに来る途中で通った、あの変な{format emph}地下ジャングル{format reset}の中。
+conversation_3v2hek_text	最後は、{format emph}東の神殿{format reset}の中にもうひとつ。
+conversation_k5nk0l_text	わかった、じゃあ{format highlight}装置を壊し{format reset}に行きましょう！
+conversation_1alf3v_text	鉱山はでかくて、秘密も危険もいっぱいだ。まっすぐな道がいちばんとは限らないよ。
+conversation_b6r8b9_text	見つけたこのジェットエンジンがあれば、探検がもっと楽になるわ。
+conversation_p2pe6o_text	そうそう、あちこち行って秘密を掘り出して、破壊の準備を整えられるね。ほら、行こ。
+conversation_jglhmm_text	残りの装置を見つけて{format highlight}壊す{format reset}んだ。
+conversation_mqmqfa_text	神殿にはもう行ったし、手に入れた装備で探検は楽になるはずだよ。
+conversation_v81wm2_text	ただ、あの謎のジャングルのことは、あたいもよく知らないんだ。
+conversation_ckclse_text	ラスティの装置をまたひとつ壊したわ。
+conversation_wzvouk_text	{format laugh}うん、最高だった！{format reset}
+conversation_yb1vmx_text	あいつはずる賢いね。鉱山じゅうに隠してやがる。
+conversation_hw5xmd_text	場所がわかってても、残りにたどり着くのは簡単じゃないよ。
+conversation_oeqkzs_text	もっと手伝いたいけど、あたいはここで仲間を守らなきゃならない。
+conversation_1wlu3i_text	仲間の何人かが、また鉱山に出ていく準備をしてるみたいなんだ。
+conversation_y85nbk_text	じゃあ、{format highlight}残りの装置をぶっ壊し{format reset}に行こう！
+conversation_o9wzoz_text	あんたの友達が早く見つかって、今度こそあいつを止められるといいね。
+conversation_g8unqh_text	頼むから{format highlight}残りの装置を壊しとくれ{format reset}。いつまで仲間をここに引き留めておけるかわからないんだ。
+conversation_hinklt_text	装置を壊したあとの地震、感じた？
+conversation_7bjdrx_text	ああ、仲間を落ち着かせるのにひと苦労したよ。揺れでみんな興奮しちまってね。
+conversation_ot1xb4_text	まだ人数を数えてないんだ。全員まだここにいるといいんだけど。
+conversation_8vqdk5_text	まだ片づけなきゃいけない装置がひとつ残ってるの。
+conversation_1t4jq7_text	あの破壊の装置が全部片づけば、みんなずっと安全になる。
+conversation_5hrt2a_text	頼むから{format highlight}最後の装置を壊しとくれ{format reset}。あれがなくなるまで安心できないよ！
+conversation_2jw2v2_text	あんたは、ほかのボットとはまるで違うね。
+conversation_pf575r_text	ちょっと気に入るスチームボットに会えるなんて、思ってもみなかったよ。
+# used_teleporter
+conversation_tb8lha_text	おい！　チューブの再開なんて許可した覚えはないぞ！
+conversation_c3vudp_text	口を閉じな、せがれ！　鉱山を移動するにはチューブがいちばんなんだよ。
+conversation_of6kl3_text	地震のせいで赤岩の通路が崩れてるの。
+conversation_p4u169_text	地震のせいだなんて証明できないだろう。何が原因かわかったもんじゃない！
+conversation_wr7t16_text	どっちにしても、片づけるには爆薬が必要よ。
+conversation_ljkhuj_text	爆破師の採掘所のあたりで{format highlight}爆薬が見つかる{format reset}と思うよ。
+conversation_kf7hxd_text	今度降りるときは、もう少し東寄りに進めば見つかるよ。
+conversation_fsgerc_text	どっちにしても、爆薬で片づけようと思ってるの。
+conversation_atnqc9_text	おや、誰かさんは爆破師の詰所に行ってきたみたいだね。{format highlight}通路を片づけて{format reset}おいで、お嬢ちゃん！
+# hub_guard_hurt
+conversation_7mti7b_text	{format nervous}いてっ！{format reset}
+# hub_guard_woke
+conversation_bg1gtj_text	{format nervous}……へ？{format reset}
+# welcome_to_the_hub
+conversation_5yt2bx_text	援軍だ！　増える前に両方やっちゃえ！
+conversation_0y97x7_text	また地震……そしてまた乱暴なボット。しっかり見張ってな、ショーン！
+conversation_swc23b_text	しゃべれるの？
+conversation_sa7wlq_text	しゃべって何が悪いんだい？　あんた、あたいらの誰かと話そうとしたことが{format emph}一度でもある{format reset}のかい、ロボット？
+conversation_h9pnyw_text	そうね。ごめんなさい。ケンカをしに来たんじゃないの。行方不明の友達を探してるだけなの。
+conversation_mkx6nq_text	その友達ってのは、茶色っぽいブリキ缶みたいなカメ野郎かい？
+conversation_jignph_text	そう！　彼を見たのね！　何があったの？　どこにいるの？
+conversation_ryszmg_text	ふむ……スチームボットを入れるのは賢くないだろうけど、あんたは本気みたいだね。
+conversation_2r5k9z_text	あたいはロージー。さあ、{format highlight}中で話そう{format reset}。知ってることを教えてやるよ。
+# floaty（クレオ・ジョンソン：舌足らずで自分を名前で呼ぶ）
+conversation_ty7umo_text	しーっ……あんた、ちびロージーとおんなじくらいうるちゃい。
+conversation_35muig_text	しーっ……
+conversation_trxx9s_text	しーっ……逃げちゃうでしょ……
+conversation_bcfgsy_text	悪いけど、あのヘドロの中で魚は生きられないと思うわ。
+conversation_ufdh71_text	魚……なんの魚？　くちゅよ。あのつるつるしたやちゅら、すぐ逃げてくの。
+conversation_x3mdff_text	クレオ、新しいくちゅがいるの。ほーら、くちゅくちゅ……
+conversation_6wq728_text	くちゅ……こっち泳いできて、あんよを守って。そしたらクレオ、走ってけるから。
+conversation_vrn5ho_text	靴は泳げないと思うけど……
+conversation_syk9tk_text	あんた、くちゅのことあんまり知らないのね。
+conversation_ejlda7_text	じゃなかったら、どうやって月の果汁の中に入ったっていうの？
+conversation_9ssddv_text	くちゅが泳げないって、なに言ってんの。泳げるにきまってるでしょ。
+conversation_f5fe22_text	靴は釣れた？
+conversation_uwbwbt_text	あー！　くちゅなんてもう知らない。クレオ、くちびるカラカラで、もうここで待ってらんない。
+conversation_7dil67_text	クレオには計画があるの。クレオはここを出て、もう二度とくちゅのことなんか考えないの。
+conversation_e7vvqa_text	そう……
+conversation_mkd1g9_text	このバケツあたま、これ以上バカなこと言う前にクレオが蹴っとばすよ。
+conversation_7c453w_text	クレオ、もうすぐ出てくの。月の果汁がなくなってきたから。
+conversation_nny1i7_text	クレオ、のどかわいた。
+conversation_atofqv_text	ほーら、くちゅくちゅくちゅ！
+# gran（ダイナマイト・ハリエット：口の悪いばあさん）
+conversation_dk7b1d_text	うちのでかくて甘ちゃんな娘がスチームボットを入れたって？　見た目よりもっとバカだね！
+conversation_0fdyik_text	おめえみたいなブリキのガラクタが、ここで何してんだい？
+conversation_xx02dp_text	ロージーに話をしようって招かれたの。
+conversation_qvnh5f_text	ミュータントのくせに甘ちゃんなうちの娘らしいよ。あんなに腕っぷしがあるのに、ブリキ缶ひとつ潰せやしない。
+conversation_n9fykw_text	それはあんまりじゃない。
+conversation_mypcv4_text	ほかにこのドカン棒の使い道があるかってんだ！
+conversation_e6z5ja_text	この肉袋、気に入った。
+conversation_3zke2l_text	おめえらの缶ひとつ吹っ飛ばすのに、何本いると思う？
+conversation_a9cchj_text	あたしゃ、ブリキ缶があたしらのオアシスをうろつくのは気に食わないね。
+conversation_9svalt_text	ロージーはおめえを中に入れたりしないで、ぶっ潰すべきだったんだよ。
+conversation_3su3ui_text	古き良き時代は、あたしらは鉱山を歩き回ってたもんさ。うっとうしいブリキのガラクタを見つけたら吹っ飛ばしてやったよ。
+conversation_oza28i_text	この肉袋、どんどん面白くなってくじゃん！
+conversation_yrhik2_text	背中に気をつけな、ブリキ娘！
+conversation_ihr9we_text	スリッパでここをうろうろするのにも飽きたよ。
+conversation_agybew_text	外に出て、地震も変なジャングルの草もまとめて吹っ飛ばしてやろうかね。
+conversation_nvv14n_text	あのうまい月の果汁をもうひと口飲んだら、出かけるとするよ。
+conversation_ezltzc_text	ドカン棒を何本かテープでまとめるかね？　穴に突っ込んで地震をおとなしくさせるのさ。
+conversation_2h242j_text	近寄るんじゃないよ！　おめえなんかにドカン棒を無駄遣いしたくないね！
+# helpfulhelen（グサグサ・ヘレン）
+conversation_146h2g_text	グサグサグサッ！
+conversation_w42y9y_text	く……来るな……この……この歯車缶！
+conversation_lbsxjr_text	わたし、危なくないわ。ただ聞きたかったのは……
+conversation_76kde3_text	グサグサグサッ！
+conversation_nilvvh_text	わかった……下がるわ！
+conversation_nrvcc5_text	グサグサグサッ！
+conversation_na5ijp_text	あたし、ロボットとの取っ組み合いは得意なんだよ。
+conversation_t4gyc9_text	つい先週も一体とやり合ったんだ。
+conversation_8z4duw_text	それに、ほとんどけがもしなかった。腕を一本生やし直しただけさ。
+conversation_68xyfp_text	刺すほうの腕じゃなくてよかったよ。
+conversation_4tb6xl_text	グサグサグサッ！
+conversation_mfx4dl_text	そう、ロボットとのケンカでね。
+conversation_2z93th_text	ロージーは、あたしが鉱山に行って刺しまくるのを嫌がるんだ。
+conversation_2r5nu3_text	もっともな話ね。
+conversation_10fkd9_text	でも、刺すのが好きなんだもん！
+conversation_sp7pdd_text	グサグサグサッ！
+conversation_6iq52s_text	あたしね、物を刺すのが好きなの。
+conversation_1su49z_text	鉱山に突撃して、右も左もグサグサ刺しまくるのが夢なんだ！
+conversation_azc2px_text	そう……
+conversation_14e8qj_text	それから左も！
+conversation_cu3ase_text	グサグサグサッ！

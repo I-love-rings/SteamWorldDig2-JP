@@ -1,0 +1,235 @@
+conversation_hj0t32_text	{format nervous}地震は……あのリアクターは不安定なベクトロンの技術だ……{format reset}
+conversation_jndfz3_text	{format laugh}違う、不安定なのはあんたのほうさ！　ついにあたいが支配者になるんだ！{format reset}
+conversation_18qzvo_text	どうかしてるわ！
+conversation_8q2tds_text	{format laugh}もうたくさんだ！{format reset}
+# rosie_boss_intro_02
+conversation_iot2uu_text	{format nervous}ド……ドット？{format reset}
+# hub_guard_2
+conversation_rtuuk8_text	ああん？
+conversation_4hbzdf_text	こんにちは、ここで何をしてるの？
+conversation_n15uxu_text	あっち行けぇ、ガルル！　失せろ！
+# run_away_with_rusty_2
+conversation_ciyvzv_text	{format nervous}リアクターが……爆発する！{format reset}
+conversation_8qc79q_text	{format nervous}地震ですべてが壊れてしまう……{format reset}
+conversation_118c4u_text	{format nervous}君はここから逃げるんだ！{format reset}
+conversation_qm6zc7_text	冗談じゃないわ！　{format emph}一緒に脱出するのよ！{format reset}
+# enter_endgame_teleporter_2
+conversation_7421mi_text	いやよ！　あなたをここに置いていくなんて！
+conversation_90knk7_text	あなたはこれで一緒に行けないのね……
+conversation_0kxcna_text	言い合ってる時間はないよ。ほかに方法はないんだ。ふたりとも、早く入って。
+conversation_cd5m29_text	さあ！
+# buddy_everyone_left
+conversation_ebuimt_text	みんなどこへ行っちゃったの？
+conversation_nr0trv_text	うーん……{format nervous}なんか気味が悪い。{format reset}
+conversation_5r1v5j_text	{format highlight}ロージーを見つけて{format reset}、何をたくらんでたのか確かめなきゃ。
+# buddy_first_generator_seen
+conversation_17f2xe_text	うわっ！　これが終末装置に違いないわ。
+conversation_jiz6v8_text	ラスティがこんなことをするなんて、信じたくなかった……
+conversation_nkppty_text	ベクトロンの部品がたくさん使われてるみたい。
+conversation_5mvh1h_text	ぶっ壊そう！　{format laugh}ひゃっほう！{format reset}
+conversation_t5tmkl_text	わあ！　これは何？
+conversation_96wcqq_text	ベクトロンの技術っぽいね。
+conversation_3ss3dz_text	ぶっ壊そう！
+# player_oasis_locked
+conversation_4kheve_text	入口がふさがってる！
+conversation_ruxx9o_text	うん、地震のせいかな？
+conversation_cct3lh_text	{format highlight}別の入り方を探して{format reset}、ロージーと話さなきゃ。
+# cutscene_fen_04
+conversation_s6wiy7_text	何それ、ここでひとりで退屈にふわふわしてろって？
+conversation_qzc1ay_text	あんたのかまどはあったかくて快適だし、あんたをからかうのは楽しいもん。{format laugh}ひひひ！{format reset}
+conversation_ruux6m_text	{format nervous}もうっ！{format reset}　こんなことしてる暇はないの、ここから{format highlight}出なきゃ{format reset}いけないのに！
+conversation_34h62o_text	{format laugh}ひひひ！{format reset}　やっぱりあたしの助けが要るみたいだね……
+conversation_de9yap_text	このあたりはもうスキャン済みだから、あたしの地図を使わせてあげても{format emph}いいかな{format reset}。
+conversation_wk05yo_text	さ、こんなとこさっさと出よう！
+conversation_h6d5t0_text	はあ……わかったわよ、行きましょ。
+# fen_haspants
+conversation_a9gtqb_text	ちょっと！　あの気持ち悪いミュータントみたいなの、なんでここにいるの？
+conversation_hsioxg_text	あれはシャイナーよ、フェン。静かにして、眠ってるんだから。
+# crab
+conversation_cl8j2w_text	バグラーブ。
+conversation_erniqz_text	バガバガグラグルド！
+conversation_hgy6ga_text	すみません、ちょっと――
+conversation_xsba9s_text	オラの岩、バグルーブ！
+conversation_eottc5_text	え、ええと……わかったわ……
+conversation_tolx3y_text	バグラーブ。
+conversation_cmj0mp_text	バグラーブ。
+conversation_kqftzz_text	ねえ、どうやってこんな奥まで来たの？
+conversation_x2c4hn_text	バガバガグラグルド！
+conversation_1d144p_text	ごめんなさい、でも――
+conversation_opes3o_text	オラのパイプ、バグルーブ！
+conversation_kzffu7_text	わかったけど、ここはあまり安全じゃないわ。もっといい場所を探したほうがいいわよ。
+conversation_514n8o_text	バグラーブ！
+conversation_rjibkc_text	はいはい、わかったわ。
+conversation_q4yhzp_text	バグラーブ。
+# swimmer（ウェット・ウィリー：舌足らずなシャイナー）
+conversation_mo6w8t_text	おふろ入るぞ。そろそろだな。オレ、くさい。
+conversation_i5u7gc_text	それに、{format singsong}ぶくぶくあわあわ{format reset}作るの好き。
+conversation_h9b611_text	ここって本当にすごい場所ね。
+conversation_7u1oej_text	ロージーが作った。ロージー、ちっちゃいころは弱っちかったんだぞ。
+conversation_d9pcrg_text	今はでっかくて強くて、オレらのために月の果汁をいっぱい持ってる。
+conversation_5hc8jc_text	オレ、飛び込みたい！　そしたら{format emph}オレ{format reset}も強くなる。
+conversation_dqkik7_text	でもロージーは月の果汁にはさわらない。重いもの持ち上げてるだけ。へんなの！
+conversation_jra7p9_text	オレも月の果汁ほしい！
+conversation_0ga9xz_text	ここ好きだけど、外のトンネルがオレを呼んでる……
+conversation_6i3ly8_text	ゆらゆら揺れて呼んでる。
+conversation_l4t4ta_text	月の果汁で泳げなくなるの、さみしいな。
+conversation_brmgbs_text	どろどろだけど、それでもあわ作るぞ。
+conversation_iyntgs_text	トンネルがずっとオレを呼んでる！
+conversation_rb7d43_text	トンネルにいる生き物、見たか？
+conversation_s21hym_text	あいつらフライにするとうまいぞ！
+conversation_ky29gq_text	揚げて、{format singsong}月の果汁をたっぷりかける。{format reset}
+conversation_7w4sjb_text	でっかいバーベキューやるぞ！
+conversation_4b9cj5_text	んー、生き物フライ大好き。
+conversation_ofc7fu_text	月の果汁で強くなる！　もっとよくなる。
+conversation_l41o8r_text	三本目の脚、ほしいな。
+# generator_sequence_break
+conversation_hu136t_text	{format laugh}ひゃっほう！{format reset}　{format singsong}行き当たりばったりの破壊！{format reset}
+# enter_endgame_teleporter_3
+conversation_sfe0sl_text	……
+conversation_fjpwyo_text	フェン……必ず迎えに来るから！
+conversation_va1y6u_text	わかってる。
+conversation_5idlry_text	さあ、行って！
+# sign_vectron2_2
+conversation_x36dp8_text	「警告：立入禁止！」
+# golden_hatch_open
+conversation_p6icsu_text	この教団の連中、みんなイカれてる。
+conversation_rm0amb_text	ええ、ほとんどね。
+conversation_4rm6n6_text	でもまあ、あいつらをビリビリさせるのが恋しいんだよね。中に入って、もっと見つけようよ！
+conversation_5q7isk_text	あの人たちの{format highlight}預言者を見つけたい{format reset}の。ラスティの居場所を知ってるかもしれない。
+# player_oasis_locked_2
+conversation_jd7aed_text	このへん、パイプがいっぱいあるね。排水管から入れるかも？
+conversation_5wy6ob_text	このパイプの反対側は、地下のジャングルにある気がするわ。
+# fen_entering_yarrow2
+conversation_444mtr_text	ねえ、この漏れてるの見て！　何に使うんだろ？
+conversation_9gicpx_text	わからないけど、あまりいいものには見えないわね。
+conversation_h3f7cn_text	地震発生装置の廃棄システムか何かかもね。
+conversation_jf4lyk_text	何が起きてるにせよ、この奇妙なジャングルは広がってるみたい。
+conversation_tkhd41_text	じゃあ、装置を見つけてぶっ壊しに行こう！
+# fen_treasure_brazier
+conversation_uo28un_text	うーん、またこの水晶。近くにかがり台はなかったわよね。
+conversation_orh8x3_text	このいまいましい神殿のどこかにあるはずよ！
+conversation_fytrwl_text	でも終末装置はそこにないじゃん。あたしは{format emph}今すぐ{format reset}あれをぶっ壊しに行きたいの！
+conversation_w7ohum_text	うん、まだかがり台を全部見つけてないよ。
+conversation_r9v53t_text	それに、あたしは今すぐ終末装置をぶっ壊したいの。
+# sign_rons_chamber
+conversation_ubahwy_text	「ロナルドの宝物庫。レベルVI以上の上級侍祭のみ入室可」
+# fen_entrance_brazier_not_lit
+conversation_y2rvga_text	門が動かない。このレバー、役立たず。
+conversation_voevwm_text	なんとかして{format highlight}動力を入れ{format reset}ればいいのかしら？
+conversation_29icwu_text	まだ役立たず！
+conversation_86fd8m_text	やっぱり{format highlight}動力を入れ{format reset}なきゃいけないと思う。
+# fen_on_armor_upgrade
+conversation_one4s1_text	ねえ、その新しいアーマー、かなりイケてるじゃん。これでもう、つぶされたとか文句言わなくて済むね。
+conversation_i2p8ul_text	まったく油断していいとは思わないけど、うん、すごくかっこいいわよね？
+conversation_6i6u7w_text	もっとかっこよくする方法、知ってる……？
+conversation_716uhd_text	{format singsong}炎の模様！{format reset}
+# fen_on_ramjet_upgrade
+conversation_mg2reo_text	わあ！　あの機械、わたしのジェットエンジンを武器に変えちゃったみたい。
+conversation_3ldyrw_text	最高！　じゃあ、この突然変異した植物を焼き払いに行こう！
+conversation_gbh1g1_text	土にも効くといいんだけど。どうやらここに埋まっちゃってるみたいだし！
+# fen_on_death_pit
+conversation_tvs6ch_text	ねえ、たぶん下には何も危ないものないよね？　あたしには安全そうに見えるけど。
+conversation_5oflga_text	あの壁ぶっ壊して、下に何があるか見てみない？　{format laugh}ひひひ！{format reset}
+conversation_6nymg5_text	ここが壁でふさがれてるのには、理由があると思うわ。
+conversation_a8vok3_text	それに、底にぶつかって粉々になるのはあんたじゃないでしょ。
+conversation_pi5rzp_text	えー、冒険心はどこ行ったのさ？
+# fen_on_lava_sea
+conversation_2h7zkh_text	{format emph}とんでもなく大きな{format reset}溶岩だまりだね！
+conversation_tw04k8_text	この教団、ほんとに炎とか破滅とかが好きなのね。溶けずにここを渡るのは無理だわ。
+conversation_c0o17p_text	ちょっと足を入れて試してみたら？　{format emph}そこまで{format reset}熱くないかもよ。
+conversation_651wxm_text	耐火仕様にでもならなきゃ無理よ！
+conversation_1hn8s0_text	それか、あたしくらいイケてれば、飛んで渡れるんだけどね。
+# fen_on_hubtube
+conversation_8yyuh8_text	嫌な予感がまだ消えないの。何かが絶対におかしいわ。
+conversation_jytjex_text	オアシスに戻ったら、ロージーにはたっぷり説明してもらわなきゃ。
+conversation_g4kaqx_text	最初からもっと疑うべきだったわ！
+conversation_vigvfw_text	あんたがもっと疑り深かったら、あたしはたぶん今もあの神殿でひとりぼっちだったよ。
+conversation_2h3jtj_text	さ、この排水管から出て、何が起きてるか見に行こう。
+# buddy_rosie_boss_fight_help
+conversation_w0gsxo_text	ねえ！　あのロケット、ここに来る途中で見たのとそっくりだよ。
+conversation_n0y3vf_text	ツルハシで叩き返してみて！
+# fen_on_temple_of_guidance_2
+conversation_nctmv1_text	まさかまたこの神殿に戻ってくるなんて思わなかった。
+conversation_77tocr_text	ここって、上のほうだけじゃなくてずっと広いんだよ。
+conversation_jpag4c_text	あたしはトーテムの中にいただけだから、このへんには入ったことないんだ。
+conversation_rzcgxv_text	きっと致命的な罠とか、そういうかっこいいものでいっぱいだよ。
+# aftermath_elmachino
+conversation_hbejz0_text	{format nervous}ひいっ！{format reset}　どいてくれ！　町長と子どもボットが先だ！
+conversation_ma479g_text	{format nervous}ご、ごめんなさい！　えっと……これでも精一杯急いでるんです！{format reset}
+conversation_fudqd9_text	みんな落ち着いて！　ひとりずつだよ！　ちゃんと列に並んで、いいね！
+conversation_pox4ng_text	おい！　列なんか作ってる暇はない！　この町が崩れる前に、さっさとロケットに乗り込むんだ！
+conversation_ewm51b_text	口を閉じな、この子は！　鉱山にはまだボットが残ってるんだよ。仲間を置いてくわけにはいかないさ！
+conversation_tdyz6x_text	ハイゼンベルクさんがロケットに点火する準備はできています。発射は一、二分なら待てますが……そのあとは{format emph}飛び立つしかありません{format reset}。
+conversation_vtsrcc_text	{format nervous}ピポパ{format reset}　バグラーブ！
+conversation_9s60lp_text	そうだそうだ！　さすがバーナクルさん！
+conversation_qo44wn_text	は？　オレは何も言ってねえぞ。
+conversation_353gqh_text	{format nervous}なんだいこりゃ!?{format reset}
+conversation_1engeq_text	おや、そこにいたのかい、お嬢ちゃん！　無事でよかったよ！
+conversation_ch1z21_text	おお、すばらしい！　迷子になったのではと心配していたのですよ。
+conversation_tb8wpb_text	赤いスカーフの鉱夫を見つけたんだね。でも、あのちっちゃな光るお友達はどこだい？
+conversation_pbnvye_text	そ……話せば長くなるの。わたし、行かなきゃ――
+conversation_u2fefz_text	無事な姿を見られてうれしいのですが、本当に{format emph}もう時間がない{format reset}のです。
+conversation_hi1tn7_text	皆さん、ロケットに乗ってください！
+conversation_t4edhq_text	スチームボットの宇宙大冒険の始まりだぜ！　{format singsong}ヒャッホー！{format reset}
+# guard_open_hatch_post
+conversation_as8gn2_text	最後にひとつだけ、お嬢さん。
+conversation_3qlskx_text	これから君は、下に広がる大きくて危険な世界を探検することになる……
+conversation_24mz6s_text	行き先を見失わないように、地図のマーカー（{image quest_pointer_arrow} と {image quest_pointer_crosshair}）を使うこともできるよ。
+conversation_4j1s12_text	賢いボットのやり方だと思うよ。
+conversation_mdsij3_text	なかなか勇敢だと思うよ。
+conversation_vaf0gm_text	地図に青い矢印（{image quest_pointer_arrow}）や照準（{image quest_pointer_crosshair}）があるのに気づいたかもしれないね。
+conversation_4zvbgq_text	マーカーを使わないのは、いわゆる「クラシック」な遊び方って言えるかもね。それがいいかどうかはさておき……
+conversation_9ah4fv_text	心配しなくていいよ。マーカーは作業台のコグ改造タブで、いつでもオン・オフを切り替えられるから。
+conversation_rkswy7_text	それで、どうする？　マーカー（{image quest_pointer_arrow} と {image quest_pointer_crosshair}）で道案内してもらうかい？
+conversation_w3uj01_text	さっきも言ったけど……
+conversation_bw07t1_text	望むなら、町の作業台でいつでもマーカーのオン・オフを切り替えられるからね。
+conversation_dvacv4_text	さて、もう引き止めないよ。赤岩の通路の{format highlight}チューブの掃除{format reset}、がんばってね。
+# fen_on_teleporter_2
+conversation_wamta4_text	ねえ、これってベクトロンの技術みたい！
+conversation_lkvb6m_text	でも動いてないみたいね。
+conversation_ocl1pj_text	……
+conversation_llzd7n_text	フェン？
+conversation_74v2pp_text	……
+conversation_hi83wt_text	どっちにしろ行き止まりみたい。ここを出ましょう。
+# fen_on_teleporter_1
+conversation_u4cd0d_text	どうしたの、フェン？
+conversation_3rpf0f_text	{format emph}そこ{format reset}には入りたくない。引き返そう。
+conversation_supvbe_text	鉱山には、ほかにもやることがいっぱいあるよ。
+# fen_on_lava_sea_2
+conversation_tm3xhy_text	またこの溶岩だまり？
+conversation_35yo2u_text	今度は渡ら{format emph}なきゃ{format reset}いけないと思うわ。
+conversation_mhir26_text	あんたもあたしと同じくらいイケてきたし、ちょうどよかったじゃん……
+conversation_fnd2g3_text	ほぼ、だけど。
+conversation_b0opbb_text	{format emph}とんでもなく大きな{format reset}溶岩だまりだね！
+conversation_17hzlg_text	この教団、ほんとに炎とか破滅とかが好きなのね。
+conversation_b7hr8v_text	さっさと渡っちゃいましょう。
+conversation_alk15j_text	だね！　新しい装備がそろって、あんたもあたしと同じくらいイケてきたし……
+conversation_qa992m_text	ほぼ、だけど。
+# fen_on_totem
+conversation_2ou9oe_text	見て！　あたしの昔のトーテムの残骸だ。
+conversation_wz87u3_text	ここで初めて会ったのが、ずいぶん昔のことみたいね？
+conversation_qxncbz_text	うん……{format emph}あそこ{format reset}に閉じ込められてたのは、懐かしいとは言えないな。
+conversation_rvd9qx_text	信者をビリビリさせるのは楽しかったけど、ほとんどはひとりでじっとしてただけだもん。
+# fen_on_distillery_door
+conversation_flred4_text	開いてると、これほんとに不気味だね。
+conversation_z5ls33_text	ほんとに中に入らなきゃだめ？
+conversation_n7df2r_text	よし。あのでっかいシャイナーが中で何をたくらんでるか見てやろう。
+conversation_viru7l_text	ロージーが中で何をしてたのかわからないわ。入る前に、少し準備したほうがいいかも？
+# sign_trials_all_upgrades
+conversation_tkltgz_text	「全アップグレード使用可」
+# sign_trials_bedrock
+conversation_40ih51_text	「見せかけと幻」
+# sign_trials_no_hook
+conversation_m31axp_text	「フックショット使用禁止」
+# sign_trials_no_hook_jetpack
+conversation_cbb9jh_text	「ジェットエンジン、\nフックショット使用禁止」
+# sign_trials_no_jetpack
+conversation_0tzxsw_text	「ジェットエンジン使用禁止」
+# sign_trials_no_upgrades
+conversation_3k7mx1_text	「アップグレード使用禁止」
+# sign_trials_only_hook
+conversation_mrg3os_text	「フックショットのみ使用可」
+# sign_trials_only_jetpack
+conversation_ytjucx_text	「ジェットエンジンのみ使用可」
+# sign_floor_is_lava
+conversation_nol9uu_text	「扉が閉ざされたままならば\n溶岩はそなたの味方にあらず\nわずかに触れただけでも\n一度出て、また入るべし」
